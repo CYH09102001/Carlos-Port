@@ -1,0 +1,265 @@
+body {
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, Consolas, monospace;
+  background: #0d0f0e;
+  color: #ececec;
+  line-height: 1.75;
+  margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+/* ---- nav ---- */
+
+nav {
+    background: transparent;
+    border-bottom: 1px solid rgba(23, 201, 154, 0.3);
+    padding: 1rem 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    font-size: .8rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(6px);
+    background-color: rgba(13, 15, 14, 0.85);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ececec;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 0.2rem;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+    color: #17c99a;
+    border-color: #17c99a;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    color: #ececec;
+    text-decoration: none;
+}
+
+.logo::before {
+    content: "[ ";
+    color: #17c99a;
+}
+
+.logo::after {
+    content: " ]";
+    color: #17c99a;
+}
+
+/* ---- layout ---- */
+
+main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 5rem 2rem 7rem;
+}
+
+.hero h1 {
+    font-size: 2.25rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.6rem;
+}
+
+.hero .subtitle {
+    color: #9a9a92;
+    font-size: 1.1rem;
+    margin-top: 0;
+}
+
+.section {
+    margin-top: 4.5rem;
+}
+
+.section h2 {
+    letter-spacing: -0.01em;
+    border-bottom: 1px solid rgba(23, 201, 154, 0.3);
+    padding-bottom: 0.5rem;
+}
+
+/* ---- skills ---- */
+
+.skills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    padding: 0;
+}
+
+.skills li {
+    font-size: 0.9rem;
+    color: #ececec;
+}
+
+.skills li::before {
+    content: "[ ";
+    color: #17c99a;
+}
+
+.skills li::after {
+    content: " ]";
+    color: #17c99a;
+}
+
+/* ---- project cards ---- */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: transparent;
+    border: 1px solid rgba(23, 201, 154, 0.3);
+    border-radius: 0;
+    padding: 2rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    transition: border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #17c99a;
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card p {
+    color: #9a9a92;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.card .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.card .tags span {
+    font-size: 0.75rem;
+    color: #9a9a92;
+}
+
+.card .tags span::before {
+    content: "[ ";
+    color: #17c99a;
+}
+
+.card .tags span::after {
+    content: " ]";
+    color: #17c99a;
+}
+
+.card a {
+    color: #17c99a;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+.card a:hover {
+    border-color: #17c99a;
+}
+
+/* ---- contact ---- */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    border: 1px solid rgba(23, 201, 154, 0.3);
+    padding: 1.75rem 1.5rem;
+    text-decoration: none;
+    color: #ececec;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-card:hover {
+    border-color: #17c99a;
+    transform: translateY(-2px);
+}
+
+.contact-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    color: #17c99a;
+}
+
+.contact-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    color: #17c99a;
+    text-transform: uppercase;
+}
+
+.contact-value {
+    font-size: 0.95rem;
+    word-break: break-all;
+}
+
+/* ---- mainframe-style accents ---- */
+
+.nav-num,
+.eyebrow,
+.card-num {
+    color: #17c99a;
+    opacity: 0.8;
+}
+
+.nav-num {
+    font-size: 0.75rem;
+    margin-right: 0.4rem;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    margin: 0 0 0.4rem;
+}
+
+.card-num {
+    font-size: 0.8rem;
+}
+
+.cursor {
+    display: inline-block;
+    color: #17c99a;
+    animation: blink 1.2s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    50.01%, 100% { opacity: 0; }
+}
